@@ -1,0 +1,9 @@
+{
+  "name": "superhigh-dev",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {}
+}
